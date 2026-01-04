@@ -52,7 +52,7 @@
 - 🔍 **Legal RAG System**  
   *Predicts court judgment outcomes with explanations using Indian legal data*
 
-  - 🧠 **AI Assignment Grader**  
+- 🧠 **AI Assignment Grader**  
   *AI-powered system that helps professors quickly and consistently grade student assignments using automated evaluation and intelligent feedback*
 
 - 🩸 **Bloodonation**  
